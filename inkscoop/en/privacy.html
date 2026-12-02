@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · InkScoop</title>
+<meta name="description" content="How InkScoop handles your photos, notes, ads and purchases.">
+<link rel="canonical" href="https://psanghyun216.github.io/inkscoop/en/privacy.html">
+<link rel="alternate" hreflang="en" href="https://psanghyun216.github.io/inkscoop/en/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://psanghyun216.github.io/inkscoop/ko/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://psanghyun216.github.io/inkscoop/privacy.html">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../site.css"></head>
+<body><main><header><a class="brand" href="index.html"><img src="../icon.png" width="46" height="46" alt="">InkScoop</a></header>
+<article>
+<h1>Privacy policy</h1>
+<p>Effective: 2026-12-02</p>
+<h2>1. On-device processing</h2>
+<p>InkScoop recognizes the text in the photos you choose on your device. Your photos, the recognized text, excerpts, sources, page numbers, tags, search terms and backup passwords never leave your device. They are never sent to the developer or to advertisers, and they are not part of any ad or purchase request. InkScoop has no server that receives notes and no account. The developer does not collect your name, email address or phone number. Recognition, note storage, search and backup work offline.</p>
+<h2>2. Ads</h2>
+<p>If you have not bought InkScoop Pro, the app shows Google AdMob ads: a banner, an interstitial after a batch export, and an optional rewarded ad that you choose to watch. Every ad request is non-personalized. The app does not ask for tracking permission (no App Tracking Transparency prompt) and does not access the IDFA. To deliver and measure ads and to prevent fraud, Google may process:</p>
+<ul>
+<li>your IP address and the approximate location derived from it (the app never asks for location permission and never collects precise location);</li>
+<li>device identifiers: the advertising ID and app set ID on Android, and the identifier for vendor (IDFV) on iOS, plus device information;</li>
+<li>ad impressions and clicks, and other app interactions with ads;</li>
+<li>diagnostics such as crash and performance data.</li>
+</ul>
+<p>Users in the European Economic Area, the UK and Switzerland can change their choices in the consent form and in the app's ad privacy option. See how Google handles this data at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. Buying InkScoop Pro stops all ad requests.</p>
+<h2>3. Android: Google ML Kit diagnostics</h2>
+<p>On Android, text recognition uses Google ML Kit models that are bundled inside the app, so no model is downloaded and recognition works offline. ML Kit still sends diagnostic and usage statistics to Google over HTTPS: an installation-specific identifier, device and app information, performance metrics, and input/output sizes and error codes of the feature. This does not include your photos or the recognized text. It happens whenever you use recognition on Android, whether or not ads are shown, and there is no switch for it in the app. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's ML Kit data disclosure</a>. On iPhone, recognition uses Apple's Vision framework and this does not apply.</p>
+<p>So the app uses the network only for optional ads (AdMob), store purchases, app status and update checks, and, on Android, the diagnostic information sent by Google ML Kit.</p>
+<p>When you open the app (and again after 12 hours or more) it checks for updates and service notices with Cloudflare (apps-ota.duetden.com). That request carries only your IP address and the request path (app ID, platform and runtime), never a user identifier or your notes.</p>
+<h2>4. Purchases</h2>
+<p>Apple (App Store) or Google (Google Play) processes the payment, restores and refunds for InkScoop Pro. The app only receives the purchase status confirmed by the store and never receives your card or payment details.</p>
+<h2>5. Exports and backups</h2>
+<p>Exported Markdown and backup files go only to the app or location you choose. A plain JSON backup contains your photos and text without encryption. With InkScoop Pro you can create a password-protected backup: it is encrypted on your device (key derived with PBKDF2, encrypted with AES-GCM). The password is never stored or sent anywhere, so if you forget it, neither you nor the developer can recover the file. Export the notes you need before you delete the app.</p>
+<h2>6. Camera permission</h2>
+<p>The camera permission is used only when you tap the button to photograph a book or document. The picture is processed on your device like any other photo. You can use InkScoop without allowing the camera by choosing photos from your library.</p>
+<h2>7. Children</h2>
+<p>InkScoop is not directed to children under 13, and the app does not knowingly collect data from them.</p>
+<h2>8. Deleting your data</h2>
+<p>Delete a note inside the app, or delete the app to remove everything it stored on your device. The developer holds no copy. Data that Google processes for ads or diagnostics is governed by Google's policies linked above.</p>
+<h2>9. This website</h2>
+<p>These pages are hosted on GitHub Pages. The support link opens a public GitHub issue form that requires a GitHub account: anything you write there is public, so do not include personal photos, notes, passwords or other private information.</p>
+<h2>10. Changes and contact</h2>
+<p>If this policy changes, the new version and its effective date will be posted on this page. For questions, use the <a href="support.html">support page</a>.</p>
+</article>
+<nav class="pages" aria-label="InkScoop">
+<a href="index.html">Home</a>
+<a href="privacy.html" aria-current="page">Privacy policy</a>
+<a href="support.html">Support</a>
+</nav>
+<p class="languages">Language: <span aria-current="true">English</span> · <a href="../ko/privacy.html" hreflang="ko" lang="ko">한국어</a></p>
+</main></body></html>

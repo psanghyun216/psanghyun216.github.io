@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 · InkScoop</title>
+<meta name="description" content="InkScoop이 사진, 노트, 광고, 구매 정보를 다루는 방식을 안내합니다.">
+<link rel="canonical" href="https://psanghyun216.github.io/inkscoop/ko/privacy.html">
+<link rel="alternate" hreflang="en" href="https://psanghyun216.github.io/inkscoop/en/privacy.html">
+<link rel="alternate" hreflang="ko" href="https://psanghyun216.github.io/inkscoop/ko/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://psanghyun216.github.io/inkscoop/privacy.html">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../site.css"></head>
+<body><main><header><a class="brand" href="index.html"><img src="../icon.png" width="46" height="46" alt="">InkScoop</a></header>
+<article>
+<h1>개인정보 처리방침</h1>
+<p>시행일: 2026-12-02</p>
+<h2>1. 기기 안 처리</h2>
+<p>InkScoop은 사용자가 고른 사진의 글자를 기기 안에서 인식합니다. 사진, 인식한 글자, 발췌문, 출처·쪽수·태그, 검색어, 백업 암호는 기기 밖으로 나가지 않습니다. 운영자 서버나 광고 회사로 보내지 않으며 광고·결제 요청에도 포함하지 않습니다. InkScoop은 노트를 받는 서버도 계정도 없습니다. 운영자는 이름, 이메일, 전화번호를 수집하지 않습니다. 글자 인식, 노트 보관, 검색, 백업은 오프라인으로 작동합니다.</p>
+<h2>2. 광고</h2>
+<p>InkScoop Pro를 구매하지 않은 경우 Google AdMob 광고(배너, 묶음 내보내기 뒤 전면 광고, 사용자가 직접 고르는 보상형 광고)를 표시합니다. 모든 광고 요청은 비개인화 광고로 보냅니다. 앱은 ‘앱 추적 허용’ 요청(ATT)을 하지 않고 광고 식별자(IDFA)에 접근하지 않습니다. Google은 광고 제공·측정·부정 클릭 방지를 위해 다음 정보를 처리할 수 있습니다.</p>
+<ul>
+<li>IP 주소와 이를 바탕으로 추정한 대략적 위치(앱은 위치 권한을 요청하지 않고 정밀 위치를 수집하지 않습니다)</li>
+<li>기기 식별자(Android 광고 ID·앱 세트 ID, iOS 앱 공급업체 식별자 IDFV)와 기기 정보</li>
+<li>광고 노출·클릭 기록과 광고 상호작용</li>
+<li>충돌·성능 등 진단 정보</li>
+</ul>
+<p>유럽경제지역·영국·스위스 사용자는 동의 화면과 앱의 ‘광고 개인정보 선택’에서 선택을 바꿀 수 있습니다. Google의 처리 방식: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. InkScoop Pro를 구매하면 광고를 요청하지 않습니다.</p>
+<h2>3. Android ML Kit 진단 정보</h2>
+<p>Android에서는 앱에 함께 들어 있는 Google ML Kit 모델로 글자를 인식하므로 모델을 내려받지 않고 오프라인으로 인식합니다. 그래도 ML Kit은 진단·사용 통계를 HTTPS로 Google에 보냅니다. 내용은 설치별 식별자, 기기·앱 정보, 성능 지표, 기능의 입출력 크기와 오류 코드이며 사진과 인식한 글자는 포함하지 않습니다. Android에서 글자 인식을 쓰면 광고 표시와 관계없이 발생하고, 앱 안에 끄는 설정은 없습니다. <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit 데이터 공개</a>를 참고하세요. iPhone은 Apple Vision으로 인식하므로 해당하지 않습니다.</p>
+<p>따라서 네트워크는 선택형 광고(AdMob), 스토어 구매, 앱 상태·업데이트 확인, Android에서 Google ML Kit이 보내는 진단 정보에만 사용합니다.</p>
+<p>이와 별도로, 앱을 열 때(그리고 12시간 이상 지나 다시 열 때) 업데이트와 서비스 공지를 확인하기 위해 Cloudflare(apps-ota.duetden.com)에 IP 주소와 요청 경로(앱 ID·플랫폼·런타임)만 보냅니다. 사용자 식별자와 노트 내용은 보내지 않습니다.</p>
+<h2>4. 구매</h2>
+<p>InkScoop Pro 결제와 복원·환불은 Apple App Store 또는 Google Play가 처리합니다. 앱은 스토어가 확인한 구매 상태만 받고 카드·결제 정보를 받지 않습니다.</p>
+<h2>5. 내보내기와 백업</h2>
+<p>내보낸 Markdown·백업 파일은 사용자가 고른 앱이나 저장 위치로만 전달됩니다. 기본 JSON 백업에는 사진과 글자가 암호화 없이 들어갑니다. InkScoop Pro의 암호 백업은 기기에서 암호화합니다(PBKDF2로 키 생성, AES-GCM 암호화). 암호는 어디에도 저장하거나 전송하지 않으므로 잊으면 사용자도 운영자도 복원할 수 없습니다. 앱을 지우기 전에 필요한 노트를 내보내 주세요.</p>
+<h2>6. 카메라 권한</h2>
+<p>카메라 권한은 ‘책이나 자료 촬영’ 버튼으로 사진을 찍을 때만 사용합니다. 찍은 사진도 다른 사진처럼 기기 안에서 처리합니다. 카메라를 허용하지 않아도 사진 보관함에서 골라 쓸 수 있습니다.</p>
+<h2>7. 아동</h2>
+<p>InkScoop은 만 13세 미만 아동을 대상으로 하지 않으며 아동의 정보를 알면서 수집하지 않습니다.</p>
+<h2>8. 삭제 방법</h2>
+<p>앱에서 노트를 삭제하거나 앱을 지우면 기기에 저장된 모든 데이터가 사라집니다. 운영자는 사본을 보관하지 않습니다. Google이 광고·진단을 위해 처리한 데이터는 위에 링크한 Google 정책을 따릅니다.</p>
+<h2>9. 이 웹사이트</h2>
+<p>이 페이지는 GitHub Pages에서 제공합니다. 고객지원 링크는 GitHub 계정이 필요한 공개 이슈 양식입니다. 그곳에 쓴 내용은 모두 공개되므로 개인 사진, 노트 내용, 암호 등 개인 정보는 적지 마세요.</p>
+<h2>10. 변경과 문의</h2>
+<p>내용이 바뀌면 이 페이지에 새 내용과 시행일을 알립니다. 문의는 <a href="support.html">고객지원</a> 페이지를 이용해 주세요.</p>
+</article>
+<nav class="pages" aria-label="InkScoop">
+<a href="index.html">소개</a>
+<a href="privacy.html" aria-current="page">개인정보 처리방침</a>
+<a href="support.html">고객지원</a>
+</nav>
+<p class="languages">언어: <span aria-current="true">한국어</span> · <a href="../en/privacy.html" hreflang="en" lang="en">English</a></p>
+</main></body></html>
