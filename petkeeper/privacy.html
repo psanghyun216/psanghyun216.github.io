@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>펫 노트 개인정보처리방침 · Pet Note Privacy Policy</title>
+<style>
+:root{color-scheme:light dark;--bg:#F3F6F4;--surface:#FFFFFF;--text:#1C312D;--muted:#56635E;--line:#E0E6E2;--accent:#1F604E;--accent-bg:#E2EFE8;--warn:#8A5300;--warn-bg:#FFF1D9}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1513;--surface:#18201D;--text:#E6EDE9;--muted:#A8B5AF;--line:#2A3531;--accent:#7CC7A6;--accent-bg:#1E3A2F;--warn:#F2C36B;--warn-bg:#3A2E14}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",Roboto,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:20px 16px 56px}
+header.top{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;font-size:18px}
+nav a{display:inline-block;padding:6px 0;margin-left:14px}
+nav a:first-child{margin-left:0}
+a{color:var(--accent)}
+section.doc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 18px;margin-top:20px}
+h1{font-size:26px;line-height:1.3;margin:0 0 4px}
+h2{font-size:20px;line-height:1.35;margin:30px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+h3{font-size:17px;margin:18px 0 4px}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.meta{color:var(--muted);font-size:15px}
+.box{background:var(--accent-bg);border-radius:10px;padding:12px 14px;margin:14px 0}
+mark.ph{background:var(--warn-bg);color:var(--warn);padding:1px 5px;border-radius:5px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;white-space:nowrap}
+footer{color:var(--muted);font-size:15px;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+  <span class="brand">펫 노트 · Pet Note</span>
+  <nav aria-label="언어 · Language"><a href="#ko">한국어</a><a href="#en">English</a><a href="index.html">목록 · Index</a></nav>
+</header>
+
+<section class="doc" id="ko" lang="ko">
+<h1>개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 14일 · 운영자: 박상현 (SANGHYUN PARK)</p>
+<p>펫 노트는 가족이 함께 강아지와 고양이의 돌봄을 기록하는 iOS 앱입니다. 이 문서는 앱이 어떤 정보를 다루고, 어디에 두고, 누구와 나누는지 설명합니다.</p>
+
+<div class="box">
+<strong>한눈에 보기</strong>
+<ul>
+<li>돌봄 기록은 팀이 직접 운영하는 서버에 저장되고, 같은 가족에 속한 사람끼리만 봅니다.</li>
+<li>이메일 주소, 연락처, 위치(GPS)는 수집하지 않습니다.</li>
+<li>사료 라벨 사진과 사진에서 읽은 원문은 기기 밖으로 나가지 않습니다.</li>
+<li>AI 기능은 동의한 뒤에만 동작하며, 외부 AI(Anthropic Claude)에는 숫자 요약만 보냅니다. 동의는 설정에서 거둘 수 있습니다.</li>
+<li>앱 안에서 계정을 바로 삭제할 수 있습니다.</li>
+</ul>
+</div>
+
+<h2>1. 수집하는 정보</h2>
+<h3>로그인 정보</h3>
+<ul>
+<li>Apple 또는 Google로 로그인하면 서버는 <strong>로그인 제공자(Apple·Google)와 그 제공자가 준 사용자 식별자</strong>만 계정에 저장합니다.</li>
+<li>이메일 주소는 저장하지 않습니다. Apple 로그인에서는 이메일을 요청하지 않고, Google 로그인 토큰에 든 이메일은 서버가 버립니다.</li>
+<li>Apple 로그인의 경우, 계정을 삭제할 때 Apple과의 연결을 끊기 위한 토큰을 암호화해 저장합니다.</li>
+<li>로그인 상태를 유지하는 세션 토큰은 기기의 iOS 키체인에 저장하고, 서버에는 그 해시값과 만료 시각만 둡니다.</li>
+</ul>
+<h3>표시 이름</h3>
+<ul>
+<li>가족 안에서 보이는 이름입니다. 처음에 Apple·Google이 알려 준 이름이 입력 칸에 미리 채워질 수 있고, 직접 고칠 수 있습니다.</li>
+<li>이 이름은 가족 데이터에만 저장되며 계정 정보에는 저장하지 않습니다.</li>
+</ul>
+<h3>가족과 돌봄 기록</h3>
+<ul>
+<li>가족 구성원 목록과 대표 보호자 여부</li>
+<li>반려동물 정보: 이름, 종(강아지 또는 고양이), 어린 시기 여부, 대형견 여부, 기록 집계에 쓰는 시간대</li>
+<li>돌봄 기록: 밥·약·산책 등 항목, 시각, 기록한 사람, 메모, 직접 만든 항목 이름</li>
+<li>일정(알림 이름과 시각), 부탁·맡기 상태, 고마움 표시</li>
+<li>식단 정보: 체중, 하루 열량 목표, 간식 상한, 주의 원료, 사료·간식 제품(이름, 성분 숫자, 원료 목록)</li>
+<li>분석 결과: 제품 분석 코멘트, 주간 리포트, 무료 체험 사용 기록</li>
+</ul>
+<h3>사료 라벨 스캔</h3>
+<ul>
+<li>라벨 사진은 기기 안에서 읽습니다(Apple Vision). <strong>사진과 읽은 원문은 서버나 외부로 보내지 않습니다.</strong></li>
+<li>읽은 내용을 확인 화면에서 확인하고 저장하면, 그때 저장한 값(제품 이름, 성분 숫자, 원료 목록)만 가족 서버에 올라갑니다.</li>
+<li>카메라와 사진 접근 권한은 "사진으로 읽기"를 처음 쓸 때만 묻습니다.</li>
+</ul>
+<h3>기기 푸시 토큰</h3>
+<ul>
+<li>알림을 허용하면 Apple이 발급한 기기 푸시 토큰과 앱 언어를 서버에 저장합니다. 가족의 부탁·맡기·완료 알림을 그 언어로 보내는 데 씁니다.</li>
+</ul>
+<h3>구매 거래 정보</h3>
+<ul>
+<li>구독을 구매하거나 복원하면 Apple이 서명한 거래 정보를 서버가 확인하고, 거래 식별자·상품·만료 시각·자동 갱신 여부를 저장합니다. 가족의 Pro 상태를 판단하는 데 씁니다.</li>
+<li>카드 번호 같은 결제 수단 정보는 받지 않습니다. 결제는 Apple이 처리합니다.</li>
+</ul>
+<h3>그 밖에</h3>
+<ul>
+<li>외부 AI 처리에 동의한 시각(동의 여부 확인용)</li>
+<li>서버 요청의 IP 주소: 과도한 요청을 막는 속도 제한에 씁니다.</li>
+<li>가족을 식별할 수 없는 합계: 날짜별 AI 호출 수와 비용, 기록이 앱·위젯·워치 중 어디서 왔는지의 날짜별 횟수</li>
+</ul>
+<h3>수집하지 않는 것</h3>
+<p>이메일 주소, 연락처, 위치(GPS), 라벨 사진, 사진에서 읽은 원문은 수집하지 않습니다.</p>
+
+<h2>2. 저장 위치</h2>
+<ul>
+<li>계정, 가족, 돌봄 기록, 구매 거래 정보, 푸시 토큰은 <strong>팀이 직접 운영하는 서버</strong>에 저장합니다. 서버 위치: 대한민국</li>
+<li>앱과 서버 사이의 통신은 HTTPS로 암호화됩니다. 연결 경로에 따라 Cloudflare 네트워크를 거쳐 전달될 수 있습니다.</li>
+<li>기기에는 세션 토큰(키체인), 화면 표시용 사본, 위젯용 요약(앱 그룹·키체인)이 저장됩니다. Apple Watch 앱은 자체 토큰을 따로 보관합니다. 로그아웃하거나 계정을 삭제하거나 가족에서 나가면 위젯·워치에 이름과 기록이 남지 않습니다.</li>
+</ul>
+
+<h2>3. 가족 안에서 공유되는 정보</h2>
+<ul>
+<li>같은 가족에 속한 모든 구성원은 그 가족의 반려동물, 돌봄 기록과 메모, 일정, 식단·제품 정보, 분석 결과, 구성원의 표시 이름을 봅니다.</li>
+<li>가족 중 누군가 Pro를 구독하면 다른 구성원에게 구독한 사람의 표시 이름이 보입니다.</li>
+<li>가족에 들어오려면 대표 보호자가 만든 초대 코드가 필요합니다. 코드는 한 번만 쓸 수 있고 정해진 시간(기본 24시간)이 지나면 쓸 수 없습니다.</li>
+<li>가족 밖의 다른 사용자에게는 공유하지 않습니다. 요약을 "텍스트로 공유"하는 기능은 사용자가 직접 고른 앱으로만 내보냅니다.</li>
+</ul>
+
+<h2>4. 외부로 전달되는 정보</h2>
+<p>정보를 판매하지 않습니다. 아래 경우에만 기기나 서버 밖으로 정보가 나갑니다.</p>
+<h3>Apple</h3>
+<ul>
+<li>Apple로 로그인: 로그인 처리</li>
+<li>App Store 결제(StoreKit): 구독 구매·복원·갱신 확인</li>
+<li>Apple 푸시 알림 서비스(APNs): 알림을 전달하기 위해 기기 토큰과 알림 내용(반려동물 이름, 항목 이름, 가족 표시 이름)이 Apple을 거칩니다. 위젯을 새로 고치는 조용한 알림에는 이름이나 항목이 들어가지 않습니다.</li>
+</ul>
+<h3>Google 로그인</h3>
+<ul><li>Google로 로그인할 때 로그인 처리를 위해 Google과 통신합니다.</li></ul>
+<h3>Google AdMob (광고)</h3>
+<ul><li>아래 6항을 참고하세요.</li></ul>
+<h3>Anthropic Claude (AI 기능)</h3>
+<ul><li>아래 5항을 참고하세요.</li></ul>
+<h3>Cloudflare (업데이트·공지·설정)</h3>
+<ul><li>아래 8항을 참고하세요.</li></ul>
+<p>이 회사들은 대한민국 밖에서 정보를 처리할 수 있습니다. 국외 이전 세부 사항(국가, 보관 기간 등): Apple(미국), Google(미국), Anthropic(미국), Cloudflare(미국 및 전 세계 네트워크 거점). 각 회사는 위에 적은 목적에 필요한 동안만, 각 회사의 개인정보처리방침에 따라 정보를 보관합니다.</p>
+<p>각 회사의 처리 방식은 해당 회사의 개인정보처리방침을 따릅니다:
+<a href="https://www.apple.com/legal/privacy/">Apple</a> ·
+<a href="https://policies.google.com/privacy">Google</a> ·
+<a href="https://www.anthropic.com/legal/privacy">Anthropic</a> ·
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></p>
+
+<h2>5. AI 기능과 Anthropic Claude</h2>
+<p>제품 분석 코멘트, 두 제품 비교 풀이, 주간 리포트, 기록에 물어보기는 외부 AI 서비스인 Anthropic Claude를 사용합니다. 요청은 기기에서 직접 가지 않고 팀 서버를 거쳐 전달됩니다.</p>
+<h3>동의</h3>
+<ul>
+<li>가족 구성원마다 이 기능들을 처음 쓰기 직전에 "외부 AI 처리 동의" 창이 한 번 뜹니다. 동의하기 전에는 아무것도 보내지 않습니다.</li>
+<li>동의는 언제든 거둘 수 있습니다: 가족 탭 → 설정 → "외부 AI 처리 동의" → "동의 거두기". 거두면 다음에 AI 기능을 쓸 때 다시 묻습니다.</li>
+</ul>
+<h3>보내는 것: 숫자 요약만</h3>
+<ul>
+<li><strong>제품 분석 코멘트·두 제품 비교</strong>: 제품 라벨의 성분 숫자(열량, 단백질·지방·수분 등의 비율), 1회 열량, 종, 어린 시기 여부, 주식인지 간식인지, 원료 목록이 있는지·주의 원료와 겹치는지·오늘 계획을 넘는지의 예/아니오. 비교할 때는 두 제품의 같은 숫자.</li>
+<li><strong>주간 리포트</strong>: 종과, 세 주 각각의 [기록한 날 수, 주식 열량, 간식 열량, 양을 모르는 기록 수].</li>
+<li><strong>기록에 물어보기</strong>: 고른 질문 번호, 종, 어린 시기 여부, 최근 14일의 날짜별 횟수·열량·간식 열량·체중, 기본 항목의 종류. 가족은 A·B·C 같은 기호로만 표시합니다.</li>
+</ul>
+<h3>보내지 않는 것</h3>
+<p>이름(사용자·가족·반려동물), 메모, 직접 만든 항목 이름, 약 이름, 제품 이름, 원료 글자, 라벨 사진, 사진에서 읽은 원문은 Claude로 보내지 않습니다.</p>
+<h3>결과와 재사용</h3>
+<ul>
+<li>AI가 고른 결과는 팀 서버에 저장되어 가족 모두가 봅니다.</li>
+<li>제품 분석 코멘트는 같은 숫자 입력이면 저장된 답을 다시 씁니다. 이 저장분에는 숫자 입력과 답만 있고 가족 정보는 없으며, 정해진 기간(기본 180일)이 지나면 지웁니다.</li>
+</ul>
+<h3>원료 풀이 사전</h3>
+<ul>
+<li>원료 이름을 눌러 보는 풀이는 팀이 미리 만들어 검수한 사전에서 나옵니다. 누를 때 AI를 호출하지 않으며 동의와 무관합니다.</li>
+<li>사전을 넓히기 위해, 사전에 없는 원료 이름 가운데 세 가족 이상에서 나온 이름의 글자만 Claude로 보낼 수 있습니다. 어느 가족의 것인지는 함께 가지 않습니다.</li>
+</ul>
+
+<h2>6. 광고 (Google AdMob)</h2>
+<ul>
+<li>Pro 구독이 없는 가족의 기기에는 Google AdMob 배너 광고가 표시됩니다. Pro 구독 중인 가족의 기기에서는 아래 동의 창을 띄우지 않고 광고 SDK도 시작하지 않습니다.</li>
+<li>광고를 시작하기 전에 순서대로 묻습니다. ① 필요한 지역에서는 Google의 동의 창(UMP) ② iOS의 "앱 추적 허용" 창. 이 창들은 첫 돌봄 기록을 마친 뒤에 뜹니다.</li>
+<li>추적을 허용하면 광고 식별자(IDFA)를 써서 맞춤 광고가 표시될 수 있습니다. 허용하지 않으면 맞춤형이 아닌 광고가 표시되며, 앱의 기능은 똑같이 쓸 수 있습니다.</li>
+<li>AdMob은 광고를 위해 기기 식별자(허용한 경우 IDFA, 그리고 IDFV), 광고 상호작용, IP 주소에 따른 대략적 위치, 진단 정보를 수집할 수 있습니다. 이 정보는 펫 노트 계정과 연결하지 않습니다.</li>
+<li>선택 바꾸기: iPhone 설정 → 개인정보 보호 및 보안 → 추적. Google 동의 창이 적용되는 지역에서는 앱 설정의 "개인정보 선택 변경"에서 다시 고를 수 있습니다.</li>
+<li>Google이 정보를 쓰는 방식: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+</ul>
+
+<h2>7. 푸시 알림</h2>
+<ul>
+<li>알림 권한은 첫 일정 저장, 첫 부탁·맡기, 홈의 "알림 켜기"에서만 묻습니다.</li>
+<li>가족 알림은 팀 서버가 Apple 푸시 알림 서비스로 직접 보냅니다. 일정 알림은 기기 안에서 예약되는 로컬 알림입니다.</li>
+<li>로그아웃하면 그 기기의 푸시 토큰 등록을 해제합니다. 알림은 iPhone 설정에서 끌 수 있습니다.</li>
+</ul>
+
+<h2>8. 업데이트와 원격 설정</h2>
+<p>앱은 업데이트·공지·설정 확인을 위해 Cloudflare(apps-ota.duetden.com)에 앱 이름·플랫폼·앱 버전 정보만 담은 요청을 보냅니다. 이 과정에서 IP 주소가 Cloudflare에 전달되며, 사용자 식별자나 앱 안의 내용은 보내지 않습니다.</p>
+<ul>
+<li>이 경로로 앱의 화면·동작 코드 업데이트, 공지, 그리고 횟수·한도 같은 설정값을 받습니다.</li>
+</ul>
+
+<h2>9. 보관 기간</h2>
+<ul>
+<li>계정과 가족 데이터: 계정을 삭제하거나 가족의 마지막 구성원이 나갈 때까지 보관합니다.</li>
+<li>개별 기록: 내가 남긴 기록은 앱에서 지울 수 있습니다. 대표 보호자가 반려동물을 삭제하면 그 반려동물의 기록도 지워집니다.</li>
+<li>세션: 로그아웃하면 바로 지우고, 쓰지 않으면 정해진 기간(기본 180일) 뒤 만료됩니다.</li>
+<li>초대 코드: 정해진 시간(기본 24시간) 뒤 쓸 수 없으며 서버에는 해시값으로만 둡니다.</li>
+<li>푸시 토큰: 로그아웃·계정 삭제 때, 또는 Apple이 더는 유효하지 않다고 알려 줄 때 지웁니다.</li>
+<li>구매 거래 기록: 전자상거래 등에서의 소비자보호에 관한 법률에 따라 5년간 보관한 뒤 지웁니다.</li>
+<li>서버 백업: 백업은 만든 날부터 최대 30일 뒤에 지워집니다. 삭제한 정보는 그때까지 백업에 남을 수 있습니다.</li>
+</ul>
+
+<h2>10. 계정 삭제</h2>
+<p><strong>삭제 방법</strong>: 앱의 가족 탭 → 오른쪽 위 설정 → "계정 삭제" → "계정 삭제". 바로 처리됩니다.</p>
+<h3>삭제되는 것</h3>
+<ul>
+<li>계정(로그인 제공자와 사용자 식별자), 모든 기기의 로그인 세션, 푸시 토큰, AI 처리 동의 기록</li>
+<li>가족 구성원 목록에서 내 표시 이름, 내가 맡았거나 부탁한 상태</li>
+<li>Apple 로그인 연결(서버가 Apple에 연결 해제를 요청합니다). Google 로그인은 기기에서 연결을 해제합니다.</li>
+<li>내가 가족의 마지막 구성원이면 반려동물, 기록, 사료·간식 제품, 분석 기록, 초대 코드까지 가족 전체</li>
+</ul>
+<h3>남는 것</h3>
+<ul>
+<li>다른 가족이 남아 있으면 내가 남긴 돌봄 기록은 그 가족에 남고, 작성자는 "떠난 가족"으로 보입니다.</li>
+<li>구매 거래 기록은 계정과의 연결이 끊긴 채 위 9항의 기간 동안 남습니다.</li>
+</ul>
+<h3>알아 둘 것</h3>
+<ul>
+<li>계정을 삭제해도 구독은 해지되지 않습니다. 구독은 App Store에서 따로 해지해야 합니다. 내가 구독한 사람이었다면 그 가족의 Pro는 꺼집니다.</li>
+<li>대표 보호자가 삭제하면 가장 먼저 합류한 가족이 대표가 됩니다.</li>
+<li>삭제한 뒤 같은 Apple·Google 계정으로 다시 로그인하면 빈 새 계정이 만들어집니다.</li>
+<li>앱을 쓸 수 없는 상황이면 psanghyun216@gmail.com로 요청해 주세요.</li>
+</ul>
+
+<h2>11. 내 정보에 대한 권리</h2>
+<ul>
+<li>앱에서 직접: 이름 바꾸기, 기록 수정·삭제, 가족 나가기, AI 처리 동의 거두기, 계정 삭제</li>
+<li>그 밖의 열람·정정·삭제·처리 정지 요청은 psanghyun216@gmail.com로 보내 주세요.</li>
+</ul>
+
+<h2>12. 어린이</h2>
+<p>펫 노트는 만 14세 미만 어린이를 대상으로 하지 않으며, 나이 정보를 묻거나 저장하지 않습니다. 어린이가 보호자 동의 없이 계정을 만든 것을 알게 되면 psanghyun216@gmail.com로 알려 주세요. 확인 후 삭제합니다.</p>
+
+<h2>13. 방침의 변경</h2>
+<p>내용이 바뀌면 이 페이지에 게시하고 위의 시행일을 고칩니다. 중요한 변경은 앱 안 공지로 알릴 수 있습니다.</p>
+
+<h2>14. 문의</h2>
+<ul>
+<li>운영자: 박상현 (SANGHYUN PARK)</li>
+<li>주소: 대한민국</li>
+<li>개인정보 보호책임자: 박상현</li>
+<li>이메일: psanghyun216@gmail.com</li>
+</ul>
+<p><a href="terms.html#ko">이용약관</a> · <a href="support.html#ko">문의하기</a></p>
+</section>
+
+<section class="doc" id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Effective date: December 14, 2026 · Operator: SANGHYUN PARK</p>
+<p>Pet Note is an iOS app for families to log the care of their dogs and cats together. This page explains what information the app handles, where it is kept and who it is shared with.</p>
+
+<div class="box">
+<strong>At a glance</strong>
+<ul>
+<li>Care records are stored on a server the team runs itself and are seen only by people in the same family group.</li>
+<li>We do not collect e-mail addresses, contacts or GPS location.</li>
+<li>Food label photos and the raw text read from them never leave your device.</li>
+<li>AI features work only after you agree, and the outside AI (Anthropic Claude) receives numeric summaries only. You can withdraw consent in Settings.</li>
+<li>You can delete your account inside the app at any time.</li>
+</ul>
+</div>
+
+<h2>1. Information we collect</h2>
+<h3>Sign-in information</h3>
+<ul>
+<li>When you sign in with Apple or Google, the server stores only <strong>the sign-in provider (Apple or Google) and the user identifier that provider gives us</strong>.</li>
+<li>We do not store your e-mail address. Sign in with Apple does not request it, and the server discards the e-mail contained in a Google sign-in token.</li>
+<li>For Sign in with Apple, we store an encrypted token used to disconnect from Apple when you delete your account.</li>
+<li>The session token that keeps you signed in is kept in the iOS keychain on your device; the server keeps only its hash and expiry time.</li>
+</ul>
+<h3>Display name</h3>
+<ul>
+<li>The name shown inside your family. The name Apple or Google provides may be pre-filled once, and you can change it.</li>
+<li>It is stored only in the family data, not in your account record.</li>
+</ul>
+<h3>Family and pet care records</h3>
+<ul>
+<li>The list of family members and who the family head is</li>
+<li>Pets: name, species (dog or cat), whether the pet is young, large-breed flag, and the time zone used for daily totals</li>
+<li>Care records: item (meal, medicine, walk and so on), time, who logged it, notes, and names of items you create</li>
+<li>Schedules (reminder name and time), ask and claim states, thanks</li>
+<li>Diet information: weight, daily calorie goal, treat limit, ingredients to avoid, and food and treat products (name, nutrition numbers, ingredient list)</li>
+<li>Analysis results: product comments, weekly reports, and the record of free tries used</li>
+</ul>
+<h3>Food label scans</h3>
+<ul>
+<li>Label photos are read on your device (Apple Vision). <strong>The photo and the raw recognized text are not sent to our server or to anyone else.</strong></li>
+<li>After you check the values on the confirmation screen and save, only the values you saved (product name, nutrition numbers, ingredient list) go to the family server.</li>
+<li>Camera and photo access is requested only the first time you use the photo reading feature.</li>
+</ul>
+<h3>Device push token</h3>
+<ul>
+<li>If you allow notifications, the server stores the device push token issued by Apple and your app language, to send family ask, claim and done notifications in that language.</li>
+</ul>
+<h3>Purchase transaction data</h3>
+<ul>
+<li>When you buy or restore a subscription, the server verifies the transaction signed by Apple and stores the transaction identifier, product, expiry time and auto-renew status, to decide the family's Pro status.</li>
+<li>We never receive payment details such as card numbers. Apple processes payments.</li>
+</ul>
+<h3>Other</h3>
+<ul>
+<li>The time you agreed to outside AI processing (to know whether you agreed)</li>
+<li>The IP address of server requests, used for rate limiting</li>
+<li>Totals that cannot identify a family: daily AI call counts and cost, and daily counts of whether records came from the app, a widget or the watch</li>
+</ul>
+<h3>What we do not collect</h3>
+<p>E-mail address, contacts, GPS location, label photos and raw text read from photos.</p>
+
+<h2>2. Where it is stored</h2>
+<ul>
+<li>Accounts, families, care records, purchase transaction data and push tokens are stored on <strong>a server the team operates itself</strong>. Server location: Republic of Korea</li>
+<li>Traffic between the app and the server is encrypted with HTTPS. Depending on the route, it may be relayed through the Cloudflare network.</li>
+<li>On your device: the session token (keychain), a copy for display, and a summary for widgets (app group and keychain). The Apple Watch app keeps its own token. After you sign out, delete your account or leave the family, no names or records remain in the widgets or on the watch.</li>
+</ul>
+
+<h2>3. What is shared inside a family</h2>
+<ul>
+<li>Every member of a family sees that family's pets, care records and notes, schedules, diet and product information, analysis results, and members' display names.</li>
+<li>When a member subscribes to Pro, other members see the subscriber's display name.</li>
+<li>Joining a family needs an invite code made by the family head. A code works once and stops working after a set time (24 hours by default).</li>
+<li>Nothing is shared with users outside the family. The "share as text" feature sends a summary only to the app you choose yourself.</li>
+</ul>
+
+<h2>4. Information sent to others</h2>
+<p>We do not sell information. Information leaves your device or our server only in these cases.</p>
+<h3>Apple</h3>
+<ul>
+<li>Sign in with Apple: signing you in</li>
+<li>App Store purchases (StoreKit): buying, restoring and renewing subscriptions</li>
+<li>Apple Push Notification service (APNs): to deliver notifications, the device token and the notification content (pet name, item name, family display name) pass through Apple. Silent notifications that refresh widgets carry no names or items.</li>
+</ul>
+<h3>Google Sign-In</h3>
+<ul><li>When you sign in with Google, the app communicates with Google to sign you in.</li></ul>
+<h3>Google AdMob (ads)</h3>
+<ul><li>See section 6.</li></ul>
+<h3>Anthropic Claude (AI features)</h3>
+<ul><li>See section 5.</li></ul>
+<h3>Cloudflare (updates, notices, settings)</h3>
+<ul><li>See section 8.</li></ul>
+<p>These companies may process information outside the Republic of Korea. Cross-border transfer details (countries, retention): Apple (United States), Google (United States), Anthropic (United States), Cloudflare (United States and its worldwide network locations). Each company keeps the information only as long as needed for the purposes above, under its own privacy policy.</p>
+<p>Each company handles information under its own privacy policy:
+<a href="https://www.apple.com/legal/privacy/">Apple</a> ·
+<a href="https://policies.google.com/privacy">Google</a> ·
+<a href="https://www.anthropic.com/legal/privacy">Anthropic</a> ·
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></p>
+
+<h2>5. AI features and Anthropic Claude</h2>
+<p>Product comments, two-product comparisons, the weekly report and asking your records use Anthropic Claude, an outside AI service. Requests do not go from your device directly; they pass through the team's server.</p>
+<h3>Consent</h3>
+<ul>
+<li>Each family member sees an "External AI processing consent" sheet once, right before first using these features. Nothing is sent before you agree.</li>
+<li>You can withdraw at any time: Family tab → Settings → "External AI processing consent" → "Withdraw consent". After that you are asked again the next time you use an AI feature.</li>
+</ul>
+<h3>What is sent: numeric summaries only</h3>
+<ul>
+<li><strong>Product comment and two-product comparison</strong>: the label's nutrition numbers (calories and percentages such as protein, fat and moisture), calories per serving, species, whether the pet is young, whether the product is a meal or a treat, and yes/no values for whether an ingredient list exists, whether it matches an ingredient you avoid, and whether a serving goes over today's plan. For a comparison, the same numbers for both products.</li>
+<li><strong>Weekly report</strong>: species and, for each of three weeks, [days recorded, meal calories, treat calories, number of records with unknown amount].</li>
+<li><strong>Ask your records</strong>: the number of the question you chose, species, whether the pet is young, per-date counts, calories, treat calories and weight for the last 14 days, and the kinds of standard items. Family members appear only as symbols such as A, B and C.</li>
+</ul>
+<h3>What is not sent</h3>
+<p>Names (yours, family members' or pets'), notes, names of items you create, medicine names, product names, ingredient text, label photos and raw text read from photos are not sent to Claude.</p>
+<h3>Results and reuse</h3>
+<ul>
+<li>The result the AI picks is stored on the team's server and seen by the whole family.</li>
+<li>Product comments reuse a stored answer when the numeric input is the same. That stored entry holds only the numeric input and the answer, no family information, and is deleted after a set period (180 days by default).</li>
+</ul>
+<h3>Ingredient glossary</h3>
+<ul>
+<li>The explanation shown when you tap an ingredient name comes from a glossary the team prepared and reviewed in advance. Tapping does not call the AI and does not depend on consent.</li>
+<li>To extend the glossary, ingredient names that are not in it and that appear in at least three families may be sent to Claude as text only. Which family they came from is not sent.</li>
+</ul>
+
+<h2>6. Ads (Google AdMob)</h2>
+<ul>
+<li>Devices of families without a Pro subscription show Google AdMob banner ads. On devices of families with Pro, the prompts below are not shown and the ad SDK is not started.</li>
+<li>Before ads start, the app asks in this order: (1) Google's consent form (UMP) in regions that require it, (2) the iOS "Allow Tracking" prompt. These appear after you finish your first care record.</li>
+<li>If you allow tracking, the advertising identifier (IDFA) may be used to show personalized ads. If you do not, non-personalized ads are shown and every feature works the same.</li>
+<li>For advertising, AdMob may collect device identifiers (the IDFA if allowed, and the IDFV), ad interactions, approximate location from your IP address, and diagnostics. This is not linked to your Pet Note account.</li>
+<li>To change your choice: iPhone Settings → Privacy &amp; Security → Tracking. In regions where Google's consent form applies, you can choose again under "Privacy choices" in the app's Settings.</li>
+<li>How Google uses information: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
+</ul>
+
+<h2>7. Push notifications</h2>
+<ul>
+<li>Notification permission is requested only when you first save a schedule, first ask or claim a task, or tap "turn on notifications" on the home screen.</li>
+<li>Family notifications are sent by the team's server directly through the Apple Push Notification service. Schedule reminders are local notifications scheduled on your device.</li>
+<li>Signing out unregisters that device's push token. You can turn notifications off in iPhone Settings.</li>
+</ul>
+
+<h2>8. Updates and remote settings</h2>
+<p>To check for updates, notices and settings the app contacts Cloudflare (apps-ota.duetden.com) with only the app id, platform and app version; your IP address reaches Cloudflare, and no user identifier or app content is sent.</p>
+<ul>
+<li>Through this route the app receives updates to its screens and behavior code, notices, and setting values such as counts and limits.</li>
+</ul>
+
+<h2>9. Retention</h2>
+<ul>
+<li>Account and family data: kept until you delete your account or the last member of the family leaves.</li>
+<li>Individual records: you can delete records you added in the app. When the family head deletes a pet, that pet's records are deleted too.</li>
+<li>Sessions: deleted when you sign out; otherwise they expire after a set period without use (180 days by default).</li>
+<li>Invite codes: stop working after a set time (24 hours by default); the server keeps only a hash.</li>
+<li>Push tokens: deleted when you sign out or delete your account, or when Apple reports the token is no longer valid.</li>
+<li>Purchase transaction records: Kept for 5 years as required by the Korean Act on the Consumer Protection in Electronic Commerce, then deleted.</li>
+<li>Server backups: Backups are deleted within 30 days of being made. Deleted information can remain in backups until then.</li>
+</ul>
+
+<h2>10. Deleting your account</h2>
+<p><strong>How</strong>: in the app, Family tab → Settings (top right) → "Delete account" → "Delete account". It takes effect immediately.</p>
+<h3>What is deleted</h3>
+<ul>
+<li>Your account (sign-in provider and user identifier), sign-in sessions on all devices, push tokens, and your AI consent record</li>
+<li>Your display name in the family member list, and tasks you claimed or asked for</li>
+<li>The Sign in with Apple connection (the server asks Apple to revoke it). For Google, the connection is revoked on your device.</li>
+<li>If you are the last member of the family: the whole family, including pets, records, food and treat products, analysis history and invite codes</li>
+</ul>
+<h3>What remains</h3>
+<ul>
+<li>If other members remain, the care records you added stay in that family and the author is shown as "Former member".</li>
+<li>Purchase transaction records remain, no longer connected to your account, for the period in section 9.</li>
+</ul>
+<h3>Good to know</h3>
+<ul>
+<li>Deleting your account does not cancel a subscription. Cancel it separately in the App Store. If you were the subscriber, that family's Pro turns off.</li>
+<li>If the family head deletes their account, the member who joined first becomes the head.</li>
+<li>Signing in again later with the same Apple or Google account creates a new, empty account.</li>
+<li>If you cannot use the app, send a request to psanghyun216@gmail.com.</li>
+</ul>
+
+<h2>11. Your rights</h2>
+<ul>
+<li>In the app: change your name, edit or delete records, leave a family, withdraw AI processing consent, delete your account</li>
+<li>For other requests to access, correct, delete or restrict your information, write to psanghyun216@gmail.com.</li>
+</ul>
+
+<h2>12. Children</h2>
+<p>Pet Note is not directed to children under 14, and it does not ask for or store age information. If you learn that a child created an account without a guardian's consent, tell us at psanghyun216@gmail.com and we will delete it after checking.</p>
+
+<h2>13. Changes to this policy</h2>
+<p>When this policy changes, we post it on this page and update the effective date above. Important changes may also be announced with a notice inside the app.</p>
+
+<h2>14. Contact</h2>
+<ul>
+<li>Operator: SANGHYUN PARK</li>
+<li>Address: Republic of Korea</li>
+<li>Privacy officer: SANGHYUN PARK</li>
+<li>E-mail: psanghyun216@gmail.com</li>
+</ul>
+<p><a href="terms.html#en">Terms of Use</a> · <a href="support.html#en">Support</a></p>
+</section>
+
+<footer>펫 노트 · Pet Note</footer>
+</main>
+</body>
+</html>
