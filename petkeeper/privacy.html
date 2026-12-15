@@ -150,7 +150,7 @@ footer{color:var(--muted);font-size:15px;margin-top:24px}
 <li><strong>기록에 물어보기</strong>: 고른 질문 번호, 종, 어린 시기 여부, 최근 14일의 날짜별 횟수·열량·간식 열량·체중, 기본 항목의 종류. 밥·약을 준 시간대를 묻는 질문에서는 밥·약 기록 시각(시 단위)도 함께 보냅니다. 가족은 A·B·C 같은 기호로만 표시합니다.</li>
 </ul>
 <h3>보내지 않는 것</h3>
-<p>이름(사용자·가족·반려동물), 메모, 직접 만든 항목 이름, 약 이름, 제품 이름, 원료 글자, 라벨 사진, 사진에서 읽은 원문은 Claude로 보내지 않습니다.</p>
+<p>이름(사용자·가족·반려동물), 메모, 직접 만든 항목 이름, 약 이름, 제품 이름, 가족을 알아볼 수 있는 원료 목록, 라벨 사진, 사진에서 읽은 원문은 Claude로 보내지 않습니다. (아래 원료 풀이 사전의 경우만 예외로, 세 가족 이상에서 나온 원료 이름의 글자만 누구 것인지 없이 보낼 수 있습니다.)</p>
 <h3>결과와 재사용</h3>
 <ul>
 <li>AI가 고른 결과는 팀 서버에 저장되어 가족 모두가 봅니다.</li>
@@ -354,7 +354,7 @@ footer{color:var(--muted);font-size:15px;margin-top:24px}
 <li><strong>Ask your records</strong>: the number of the question you chose, species, whether the pet is young, per-date counts, calories, treat calories and weight for the last 14 days, and the kinds of standard items. For the question about feeding and medicine times, the hour of each meal and medicine log (hour only) is also sent. Family members appear only as symbols such as A, B and C.</li>
 </ul>
 <h3>What is not sent</h3>
-<p>Names (yours, family members' or pets'), notes, names of items you create, medicine names, product names, ingredient text, label photos and raw text read from photos are not sent to Claude.</p>
+<p>Names (yours, family members' or pets'), notes, names of items you create, medicine names, product names, an ingredient list that could identify your family, label photos and raw text read from photos are not sent to Claude. (The only exception is the ingredient glossary below: single ingredient names seen in at least three families may be sent as text, without saying whose they are.)</p>
 <h3>Results and reuse</h3>
 <ul>
 <li>The result the AI picks is stored on the team's server and seen by the whole family.</li>
